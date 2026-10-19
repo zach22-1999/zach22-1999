@@ -43,7 +43,7 @@ GitHub 适合放代码和完整方法，但很多还在试、还没写成教程�
 
 ### [amazon-skills](https://github.com/zach22-1999/amazon-skills)
 
-给 Amazon 卖家和跨境电商运营使用的 Agent Skills。现在包括亚马逊选品调研、功能需求验证、Listing 健康检查、广告搜索词分析、CVR 阈值诊断，以及创建新 Seller Skill 的工程流程。
+给 Amazon 卖家和跨境电商运营使用的 Agent Skills。现在包括亚马逊选品调研、功能需求验证、Listing 健康检查、广告搜索词报告分析、ABA 热门搜索词分析、CVR 阈值诊断，以及创建新 Seller Skill 的工程流程。
 
 ### [lingxing-mcp](https://github.com/zach22-1999/lingxing-mcp)
 
@@ -53,9 +53,13 @@ GitHub 适合放代码和完整方法，但很多还在试、还没写成教程�
 
 一份面向卖家的 GBrain 中文实操手册，也是我对 AI 业务记忆的阶段性答案：Skill 和 MCP 负责“怎么做”，GBrain 负责留下“为什么这样做”。
 
+### [grok-bot-amazon-team](https://github.com/zach22-1999/grok-bot-amazon-team)
+
+我在 Grok Bot 上搭的亚马逊 AI 团队：1 个船长 + 12 个业务岗位。每个岗位负责什么、不做什么、交给谁、什么时候停下来问人，以及岗位之间的交接链和每周复盘回路，全部公开，照着就能给自己的机器人写说明。
+
 ### [generic-skills](https://github.com/zach22-1999/generic-skills)
 
-不只服务跨境电商的通用 Agent Skills，包含领导力教练、文档转换和内容发布工作流。
+不只服务跨境电商的通用 Agent Skills，现在包括亚马逊领导力教练（用领导力原则做决策、复盘和沟通）和术语挖掘（做任务前先弄清 AI 听得懂的专业术语，给出「大白话 → 术语版」的提示词对照）。
 
 ## 你可以直接从一个问题开始
 
@@ -64,6 +68,7 @@ GitHub 适合放代码和完整方法，但很多还在试、还没写成教程�
 - 想检查 Listing 为什么看得懂却不想买：试试 [Listing 健康检查 Skill](https://github.com/zach22-1999/amazon-skills/tree/main/skills/zach-listing-health-checker)。
 - 想让 AI Agent 读取领星 ERP：从 [Lingxing MCP](https://github.com/zach22-1999/lingxing-mcp) 开始。
 - 想让 Agent 长期记住业务判断：读一遍 [卖家第二大脑](https://github.com/zach22-1999/seller-second-brain)。
+- 想给自己搭一支分工清楚的 AI 团队：照着 [Grok Bot 亚马逊团队](https://github.com/zach22-1999/grok-bot-amazon-team) 的岗位说明来写。
 
 ## 我比较相信的几件事
 
@@ -73,6 +78,6 @@ GitHub 适合放代码和完整方法，但很多还在试、还没写成教程�
 
 ## English summary
 
-I am Zach, an Amazon seller building practical AI tools for cross-border ecommerce. My open-source work includes engineering-grade Amazon Seller Agent Skills for product research, listing audits and advertising analysis; a Lingxing ERP MCP server; and a Chinese GBrain field guide for long-term business memory. These projects come from real ecommerce operations, not generic prompt collections.
+I am Zach, an Amazon seller building practical AI tools for cross-border ecommerce. My open-source work includes engineering-grade Amazon Seller Agent Skills for product research, listing audits and advertising analysis; a Lingxing ERP MCP server; a Chinese GBrain field guide for long-term business memory; and an open role handbook for a 13-bot Amazon AI team built on Grok Bot. These projects come from real ecommerce operations, not generic prompt collections.
 
 For ongoing experiments and field notes, follow the WeChat official account **Zach的进化笔记** or add me on WeChat using the QR codes above.
