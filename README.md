@@ -2,6 +2,8 @@
 
 Amazon Seller Skills · 亚马逊选品 Skill · 领星 ERP MCP · GBrain 实操手册
 
+个人主页与全部开源索引：[zach-hub.com](https://zach-hub.com/) · [文章库（70+ 篇实战精选）](https://zach-hub.com/articles.html) · [X (@1999Zach22)](https://x.com/1999Zach22)
+
 你好，我是 Zach。
 
 我不是先学 AI，再来找跨境电商场景。是做亚马逊时遇到了一堆反复出现的问题，才一路把 Agent Skills、MCP 和知识库接进真实业务。
@@ -80,4 +82,4 @@ GitHub 适合放代码和完整方法，但很多还在试、还没写成教程�
 
 I am Zach, an Amazon seller building practical AI tools for cross-border ecommerce. My open-source work includes engineering-grade Amazon Seller Agent Skills for product research, listing audits and advertising analysis; a Lingxing ERP MCP server; a Chinese GBrain field guide for long-term business memory; and an open role handbook for a 13-bot Amazon AI team built on Grok Bot. These projects come from real ecommerce operations, not generic prompt collections.
 
-For ongoing experiments and field notes, follow the WeChat official account **Zach的进化笔记** or add me on WeChat using the QR codes above.
+Visit [zach-hub.com](https://zach-hub.com/) for the full index of open-source tools and selected articles. For ongoing experiments and field notes, follow the WeChat official account **Zach的进化笔记**, follow [@1999Zach22 on X](https://x.com/1999Zach22), or add me on WeChat using the QR codes above.
