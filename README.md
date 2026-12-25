@@ -2,7 +2,7 @@
 
 Amazon Seller Skills · 亚马逊选品 Skill · 领星 ERP MCP · GBrain 实操手册
 
-个人主页与全部开源索引：[zach-hub.com](https://zach-hub.com/) · [文章库（70+ 篇实战精选）](https://zach-hub.com/articles.html) · [X (@1999Zach22)](https://x.com/1999Zach22)
+个人主页与全部开源索引：[zach-hub.com](https://zach-hub.com/) · [文章库（实战精选归档）](https://zach-hub.com/articles.html) · [X (@1999Zach22)](https://x.com/1999Zach22)
 
 你好，我是 Zach。
 
